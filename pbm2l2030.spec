@@ -14,7 +14,7 @@ Lexmark 2030 Color Jetprinter printer driver.
 
 %prep
 %setup -c -q
-%patch0 -p0
+%patch 0 -p0
 
 %build
 %make CFLAGS="%{optflags}" LDFLAGS="%{ldflags}"
